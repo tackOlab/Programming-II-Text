@@ -1,18 +1,56 @@
 = レポート課題の雛形
 
-課題で配布するソースコードの雛形を示す．ここにない課題の雛形は，準備ができ次第掲載する．
+課題で配布するソースコードの雛形を示す．課題5以降の雛形は，本講義で配布するライブラリを使用する．準備については，xref:vscode.adoc#library[ライブラリを使う課題のための設定]を参照すること．
 
-[#_No3]
-== 課題3
+[#_No1]
+== 課題1
+.課題1-1
 ====
 [source,c,linenums]
 ----
-include::example$/report3.c[]
+include::example$/2027/report1-1.c[]
+----
+====
+
+.課題1-2〜1-5 (report1.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/report1.c[]
+----
+====
+
+[#_No2]
+== 課題2
+.課題2-1 (report2-1.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/report2-1.c[]
+----
+====
+
+[#_No3]
+== 課題3
+.課題3-1 (report3-1.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/report3-1.c[]
+----
+====
+
+.課題3-2〜3-4 (report3.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/report3.c[]
 ----
 ====
 
 [#_No4]
 == 課題4
+.課題4 (report4new.c)
 ====
 [source,c,linenums]
 ----
@@ -20,10 +58,26 @@ include::example$/report4new.c[]
 ----
 ====
 
+[#_No5]
+== 課題5
+.課題5-1 (report5-1.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/report5-1.c[]
+----
+====
+
+.課題5-2，5-3 (report5.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/report5.c[]
+----
+====
+
 [#_No6]
 == 課題6
-課題6および課題7の雛形は，本講義で配布するライブラリを使用する．準備については，xref:vscode.adoc#library[ライブラリを使う課題のための設定]を参照すること．
-
 .課題6-1 (report6-1.c)
 ====
 [source,c,linenums]
@@ -32,7 +86,7 @@ include::example$/2027/report6-1.c[]
 ----
 ====
 
-.課題6 (report6.c)
+.課題6-2〜6-4 (report6.c)
 ====
 [source,c,linenums]
 ----
@@ -42,7 +96,6 @@ include::example$/2027/report6.c[]
 
 [#_No7]
 == 課題7
-
 .課題7-1 (report7-1.c)
 ====
 [source,c,linenums]
@@ -51,10 +104,67 @@ include::example$/2027/report7-1.c[]
 ----
 ====
 
-.課題7 (report7.c)
+.課題7-2〜7-5 (report7.c)
 ====
 [source,c,linenums]
 ----
 include::example$/2027/report7.c[]
 ----
 ====
+
+[#_No8]
+== 課題8
+.課題8-1 (report8-1.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/report8-1.c[]
+----
+====
+
+.課題8-2〜8-4 (report8.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/report8.c[]
+----
+====
+
+[#_No9]
+== 課題9
+課題9は，複数のソースファイルからなるプログラムを作成する．ビルドの方法については，xref:vscode.adoc#multifile[複数のソースファイルからなるプログラム]を参照すること．
+
+.課題9-1 (report9-1.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/kadai9/report9-1.c[]
+----
+====
+
+.課題9-2 (main.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/kadai9/main.c[]
+----
+====
+
+.課題9-3 (test_my_image.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/kadai9/test_my_image.c[]
+----
+====
+
+[#_No10]
+== 課題10
+.課題10 (report10.c)
+====
+[source,c,linenums]
+----
+include::example$/2027/report10.c[]
+----
+====
+
