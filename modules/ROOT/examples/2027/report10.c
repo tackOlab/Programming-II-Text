@@ -83,7 +83,7 @@ int main(void) {
 /*
  * 課題10-2
  * 幅 width，高さ height のブロックの中の全ての値を，その平均値に置き換える．
- * p はブロックの値が入った作業用の領域の先頭アドレス．行 i，列 j の値は p[i * width + j] にある．
+ * p は作業用の領域の先頭アドレス．行 i，列 j の値は p[i * width + j] にある．
  */
 void my_average_2D(int width, int height, float *p) {
   /* 自分で考える */
@@ -203,7 +203,7 @@ void blk_copy(int width, unsigned char *in, int blkwidth, int blkheight, float *
 }
 
 /*
- * 確認用: 画像の中の，左上の画素が (x0, y0) のブロックに処理 func を行い，処理の前後の値を表示する．
+ * 確認用: 左上の画素が (x0, y0) のブロックに処理 func を行い，前後の値を表示する．
  * 画像そのものは書き換えない．
  */
 void show_block(int imgwidth, unsigned char *imgdata, int x0, int y0, void (*func)(int, int, float *)) {

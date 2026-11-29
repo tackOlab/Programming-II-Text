@@ -35,7 +35,7 @@ int main(void) {
   check_image_create(my_image_create);
   check_image_destroy(my_image_destroy);
   check_image_enlarge(my_image_enlarge);
-  // check_image_enlarge_bilinear(my_image_enlarge_bilinear);  // 課題7-5 (発展) に取り組むときに有効にする
+  // check_image_enlarge_bilinear(my_image_enlarge_bilinear);  // 課題7-5 (発展) で有効にする
   check_summary();
 
   memory_report();  // 確保と解放の記録を表示する
