@@ -9,6 +9,8 @@
 ** xref:ROOT:chapter03.adoc#_多次元配列[多次元配列]
 * xref:ROOT:chapter04.adoc[関数とマクロ]
 * xref:ROOT:chapter05.adoc[ポインタ]
+* xref:ROOT:chapter06.adoc[構造体]
+* xref:ROOT:chapter07.adoc[動的メモリ確保]
 * xref:ROOT:reports.adoc[レポート課題の雛形]
 ** xref:ROOT:reports.adoc#_No3[No.3]
 ** xref:ROOT:reports.adoc#_No4[No.4]
