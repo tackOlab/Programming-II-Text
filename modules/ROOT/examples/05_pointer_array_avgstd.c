@@ -8,7 +8,7 @@ int main() {
   int num_data = 5;
   double average, stdev;
   get_average_stdev(&data[0], num_data, &average, &stdev);
-  printf("平均値は%f, 分散は%fです\n", average, stdev);
+  printf("平均値は%f, 標準偏差は%fです\n", average, stdev);
 }
 
 void get_average_stdev(int *in, int N, double *average, double *stdev) {
