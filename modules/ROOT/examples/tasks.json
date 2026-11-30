@@ -9,6 +9,9 @@
 				"-fcolor-diagnostics",
 				"-fansi-escape-codes",
 				"-g",
+				"-Wall",
+				"-Wextra",
+				"-Wno-unused-parameter",
 				"${file}",
 				"-o",
 				"${fileDirname}\\${fileBasenameNoExtension}.exe"
