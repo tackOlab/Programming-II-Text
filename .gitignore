@@ -1,0 +1,25 @@
+# 演習問題 (非公開のリポジトリ) から公開のたびに作るもの．ここには commit しない (元は演習問題の1か所)．
+# 作るのは演習問題の tools/build_site_content.sh (GitHub Actions と tools/preview_text.sh が使う)．
+modules/ROOT/attachments/slides/
+modules/ROOT/attachments/tasks/
+modules/ROOT/partials/slides-list.adoc
+/modules/ROOT/examples/2027/kadai9/main.c
+/modules/ROOT/examples/2027/kadai9/report9-1.c
+/modules/ROOT/examples/2027/kadai9/test_my_image.c
+/modules/ROOT/examples/2027/report1-1.c
+/modules/ROOT/examples/2027/report1.c
+/modules/ROOT/examples/2027/report10.c
+/modules/ROOT/examples/2027/report2-1.c
+/modules/ROOT/examples/2027/report3-1.c
+/modules/ROOT/examples/2027/report3.c
+/modules/ROOT/examples/2027/report5-1.c
+/modules/ROOT/examples/2027/report5.c
+/modules/ROOT/examples/2027/report6-1.c
+/modules/ROOT/examples/2027/report6.c
+/modules/ROOT/examples/2027/report7-1.c
+/modules/ROOT/examples/2027/report7.c
+/modules/ROOT/examples/2027/report8-1.c
+/modules/ROOT/examples/2027/report8.c
+/modules/ROOT/examples/report4new.c
+/modules/ROOT/examples/tasks_lib.json
+.DS_Store

@@ -2,9 +2,6 @@
 = 使用するC言語開発環境
 ここでは，本講義で使用するC言語開発環境について説明する．
 
-// slides: 講義スライドへのリンク．演習問題/slides2027/build.js --site が書く．手で直さない．
-講義スライド：xref:attachment$slides/lecture01.html[第1回「開発環境とデバッガ」,window=_blank]，xref:attachment$slides/lecture06.html[第6回「ポインタ」,window=_blank]，xref:attachment$slides/lecture10.html[第10回「分割コンパイルとテスト」,window=_blank]
-
 C言語の開発環境は
 
 * コンパイラ
