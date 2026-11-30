@@ -3,6 +3,7 @@
 *** xref:ROOT:vscode.adoc#debugger[デバッガの使い方]
 *** xref:ROOT:vscode.adoc#library[ライブラリを使う課題のための設定]
 *** xref:ROOT:vscode.adoc#multifile[複数のソースファイルからなるプログラム]
+* xref:ROOT:slides.adoc[講義スライド]
 * xref:ROOT:01/chapter01.adoc[コンピュータとプログラミング]
 * xref:ROOT:chapter02.adoc[文字と文字列]
 ** xref:ROOT:chapter02.adoc#_文字[文字]

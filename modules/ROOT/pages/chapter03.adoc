@@ -1,3 +1,6 @@
+// slides: 講義スライドへのリンク．演習問題/slides2027/build.js --site が書く．手で直さない．
+講義スライド：xref:attachment$slides/lecture02.html[第2回「文字と文字列，配列」,window=_blank]，xref:attachment$slides/lecture03.html[第3回「関数と引数，戻り値」,window=_blank]
+
 
 
 == 配列
